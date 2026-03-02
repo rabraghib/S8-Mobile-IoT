@@ -87,5 +87,11 @@
             android:layout_height="wrap_content"
             android:text="Fingerprint Authentication" />
 
+        <Button
+            android:id="@+id/btn_maps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Google Maps" />
+
     </LinearLayout>
 </ScrollView>

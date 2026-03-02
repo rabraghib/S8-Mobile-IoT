@@ -24,6 +24,7 @@ import com.rabraghib.dev_mobile_labs.activity_11.NumberSoundActivity;
 import com.rabraghib.dev_mobile_labs.activity_12.AnimalListActivity;
 import com.rabraghib.dev_mobile_labs.activity_12_menu.AboutActivity;
 import com.rabraghib.dev_mobile_labs.activity_12_menu.ContactActivity;
+import com.rabraghib.dev_mobile_labs.maps.MapsActivity;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -58,6 +59,9 @@ public class MainActivity extends AppCompatActivity {
         findViewById(R.id.btn_fingerprint)
                 .setOnClickListener(v -> startActivity(
                         new Intent(this, com.rabraghib.dev_mobile_labs.fingerprint.MainActivity.class)));
+
+        findViewById(R.id.btn_maps)
+                .setOnClickListener(v -> startActivity(new Intent(this, MapsActivity.class)));
     }
 
     @Override
