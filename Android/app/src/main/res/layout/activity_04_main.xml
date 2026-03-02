@@ -5,6 +5,6 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity6">
+    tools:context=".activity_04.Activity04">
 
 </androidx.constraintlayout.widget.ConstraintLayout>

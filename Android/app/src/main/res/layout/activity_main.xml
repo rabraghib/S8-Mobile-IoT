@@ -1,19 +1,91 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".MainActivity">
 
-    <TextView
-        android:layout_width="wrap_content"
+    <LinearLayout
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="16dp">
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+        <TextView
+            style="@style/TextAppearance.Material3.HeadlineMedium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:text="Dev Mobile Labs"
+            android:textAppearance="@style/TextAppearance.AppCompat.Display4" />
+
+        <Button
+            android:id="@+id/btn_activity_02"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Activity 02" />
+
+        <Button
+            android:id="@+id/btn_activity_03"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Activity 03" />
+
+        <Button
+            android:id="@+id/btn_activity_04"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Activity 04" />
+
+        <Button
+            android:id="@+id/btn_activity_05"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Activity 05" />
+
+        <Button
+            android:id="@+id/btn_activity_06"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Activity 06" />
+
+        <Button
+            android:id="@+id/btn_activity_08"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Activity 08" />
+
+        <Button
+            android:id="@+id/btn_activity_09"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Activity 09" />
+
+        <Button
+            android:id="@+id/btn_activity_11_animal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Activity 11: Animal Sounds" />
+
+        <Button
+            android:id="@+id/btn_activity_11_number"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Activity 11: Number Sounds" />
+
+        <Button
+            android:id="@+id/btn_activity_12"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Activity 12: Animal List" />
+
+        <Button
+            android:id="@+id/btn_fingerprint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fingerprint Authentication" />
+
+    </LinearLayout>
+</ScrollView>

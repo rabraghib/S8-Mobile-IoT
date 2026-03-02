@@ -1,5 +1,6 @@
 package com.rabraghib.dev_mobile_labs;
 
+import android.content.Intent;
 import android.os.Bundle;
 
 import androidx.activity.EdgeToEdge;
@@ -7,6 +8,17 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
+
+import com.rabraghib.dev_mobile_labs.activity_02.Activity02;
+import com.rabraghib.dev_mobile_labs.activity_03.Activity03;
+import com.rabraghib.dev_mobile_labs.activity_04.Activity04;
+import com.rabraghib.dev_mobile_labs.activity_05.Activity05;
+import com.rabraghib.dev_mobile_labs.activity_06.Activity06;
+import com.rabraghib.dev_mobile_labs.activity_08.Activity08;
+import com.rabraghib.dev_mobile_labs.activity_09.CardViews;
+import com.rabraghib.dev_mobile_labs.activity_11.AnimalSoundActivity;
+import com.rabraghib.dev_mobile_labs.activity_11.NumberSoundActivity;
+import com.rabraghib.dev_mobile_labs.activity_12.AnimalListActivity;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -20,5 +32,26 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+
+        // Basic Activities
+        findViewById(R.id.btn_activity_02).setOnClickListener(v -> startActivity(new Intent(this, Activity02.class)));
+        findViewById(R.id.btn_activity_03).setOnClickListener(v -> startActivity(new Intent(this, Activity03.class)));
+        findViewById(R.id.btn_activity_04).setOnClickListener(v -> startActivity(new Intent(this, Activity04.class)));
+        findViewById(R.id.btn_activity_05).setOnClickListener(v -> startActivity(new Intent(this, Activity05.class)));
+        findViewById(R.id.btn_activity_06).setOnClickListener(v -> startActivity(new Intent(this, Activity06.class)));
+        findViewById(R.id.btn_activity_08).setOnClickListener(v -> startActivity(new Intent(this, Activity08.class)));
+        findViewById(R.id.btn_activity_09).setOnClickListener(v -> startActivity(new Intent(this, CardViews.class)));
+
+        // Complex Activities
+        findViewById(R.id.btn_activity_11_animal)
+                .setOnClickListener(v -> startActivity(new Intent(this, AnimalSoundActivity.class)));
+        findViewById(R.id.btn_activity_11_number)
+                .setOnClickListener(v -> startActivity(new Intent(this, NumberSoundActivity.class)));
+        findViewById(R.id.btn_activity_12)
+                .setOnClickListener(v -> startActivity(new Intent(this, AnimalListActivity.class)));
+
+        findViewById(R.id.btn_fingerprint)
+                .setOnClickListener(v -> startActivity(
+                        new Intent(this, com.rabraghib.dev_mobile_labs.fingerprint.MainActivity.class)));
     }
 }
