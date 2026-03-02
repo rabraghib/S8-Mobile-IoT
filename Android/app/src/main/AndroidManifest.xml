@@ -13,19 +13,55 @@
         android:theme="@style/Theme.DevMobileLabs"
         tools:targetApi="31">
         <activity
-            android:name=".MainActivity6"
+            android:name=".fingerprint.MainActivity"
             android:exported="false" />
         <activity
-            android:name=".MainActivity5"
+            android:name=".GridAdvancedActivity"
             android:exported="false" />
         <activity
-            android:name=".MainActivity4"
+            android:name=".activity_05.ListAdvancedActivity"
             android:exported="false" />
         <activity
-            android:name=".MainActivity2"
+            android:name=".activity_05.SpinnerActivity"
             android:exported="false" />
         <activity
-            android:name=".MainActivity3"
+            android:name=".activity_05.GridActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity_05.ListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity_09.CardViews"
+            android:exported="false" />
+        <activity
+            android:name=".activity_12.AnimalListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity_12.AnimalDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity_11.NumberSoundActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity_11.AnimalSoundActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity_08.Activity08"
+            android:exported="false" />
+        <activity
+            android:name=".activity_06.Activity06"
+            android:exported="false" />
+        <activity
+            android:name=".activity_05.Activity05"
+            android:exported="false" />
+        <activity
+            android:name=".activity_04.Activity04"
+            android:exported="false" />
+        <activity
+            android:name=".activity_02.Activity02"
+            android:exported="false" />
+        <activity
+            android:name=".activity_03.Activity03"
             android:exported="false" />
         <activity
             android:name=".MainActivity"
