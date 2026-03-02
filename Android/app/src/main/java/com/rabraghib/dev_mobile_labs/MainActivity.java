@@ -2,8 +2,11 @@ package com.rabraghib.dev_mobile_labs;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.view.Menu;
+import android.view.MenuItem;
 
 import androidx.activity.EdgeToEdge;
+import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
@@ -19,6 +22,8 @@ import com.rabraghib.dev_mobile_labs.activity_09.CardViews;
 import com.rabraghib.dev_mobile_labs.activity_11.AnimalSoundActivity;
 import com.rabraghib.dev_mobile_labs.activity_11.NumberSoundActivity;
 import com.rabraghib.dev_mobile_labs.activity_12.AnimalListActivity;
+import com.rabraghib.dev_mobile_labs.activity_12_menu.AboutActivity;
+import com.rabraghib.dev_mobile_labs.activity_12_menu.ContactActivity;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -53,5 +58,23 @@ public class MainActivity extends AppCompatActivity {
         findViewById(R.id.btn_fingerprint)
                 .setOnClickListener(v -> startActivity(
                         new Intent(this, com.rabraghib.dev_mobile_labs.fingerprint.MainActivity.class)));
+    }
+
+    @Override
+    public boolean onCreateOptionsMenu(Menu menu) {
+        getMenuInflater().inflate(R.menu.test, menu);
+        return super.onCreateOptionsMenu(menu);
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(@NonNull MenuItem item) {
+        int id = item.getItemId();
+        if (id == R.id.a1) {
+            startActivity(new Intent(this, ContactActivity.class));
+        }
+        if (id == R.id.a2) {
+            startActivity(new Intent(this, AboutActivity.class));
+        }
+        return super.onOptionsItemSelected(item);
     }
 }
