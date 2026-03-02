@@ -43,7 +43,7 @@
             android:id="@+id/btn_activity_05"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Activity 05" />
+            android:text="Activity 05 (ListView, RecyclerView)" />
 
         <Button
             android:id="@+id/btn_activity_06"
